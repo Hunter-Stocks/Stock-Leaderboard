@@ -1,0 +1,85 @@
+{
+ "date": "2026-11-30",
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 6,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 10.35,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 71,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.5,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 15,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 9.41,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 9.2,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 16,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 8.93,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "BBY",
+   "name": "Best Buy",
+   "score": 8.41,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe1",
+   "days": 1,
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "score": 8.25,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 3,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 8.13,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "VTRS",
+   "name": "Viatris",
+   "score": 8.04,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 7.98,
+   "commodity_flag": ""
+  }
+ ]
+}

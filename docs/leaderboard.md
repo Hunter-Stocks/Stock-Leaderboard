@@ -1,17 +1,19 @@
-# Market Leadership Board — 2026-11-27
+# Market Leadership Board — 2026-11-30
 
-_5 green leader(s) · 8 names on the board · updates weekdays after close_
+_4 green leader(s) · 10 names on the board · updates weekdays after close_
 
 | Status | Symbol | Name | Score | Note |
 |---|---|---|---|---|
-| 🟢 14 | **OKTA** | Okta, Inc. | 9.21 |  |
-| 🟢 70 | **MRNA** | Moderna | 9.2 |  |
-| 🟢 15 | **CRL** | Charles River Laboratories | 9.02 |  |
-| 🟢 5 | **PANW** | Palo Alto Networks | 8.69 |  |
-|  | **VTRS** | Viatris | 8.65 |  |
-| 🟢 4 | **TGT** | Target Corporation | 8.51 |  |
-| 🌊 1 | **BBY** | Best Buy | 8.26 |  |
-| 🌊 2 | **HUM** | Humana | 7.81 |  |
+| 🟢 6 | **PANW** | Palo Alto Networks | 10.35 |  |
+| 🟢 71 | **MRNA** | Moderna | 9.5 |  |
+| 🟢 15 | **OKTA** | Okta, Inc. | 9.41 |  |
+|  | **ZS** | Zscaler Inc. | 9.2 |  |
+| 🟢 16 | **CRL** | Charles River Laboratories | 8.93 |  |
+| 🌊 2 | **BBY** | Best Buy | 8.41 |  |
+| 🟡 1 | **TGT** | Target Corporation | 8.25 |  |
+| 🌊 3 | **HUM** | Humana | 8.13 |  |
+| 🌊 1 | **VTRS** | Viatris | 8.04 |  |
+|  | **CRWD** | CrowdStrike | 7.98 |  |
 
 Legend: 🌊 momentum building · 🟢 market leader · 🟡 leadership weakening · 🔴 leadership broken.
 Day count is cumulative over the run (wave + green). Score = leadership strength 1-10 (+1 elite bonus).
