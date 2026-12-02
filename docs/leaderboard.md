@@ -1,19 +1,19 @@
-# Market Leadership Board — 2026-11-30
+# Market Leadership Board — 2026-12-02
 
-_4 green leader(s) · 10 names on the board · updates weekdays after close_
+_5 green leader(s) · 10 names on the board · updates weekdays after close_
 
 | Status | Symbol | Name | Score | Note |
 |---|---|---|---|---|
-| 🟢 6 | **PANW** | Palo Alto Networks | 10.35 |  |
-| 🟢 71 | **MRNA** | Moderna | 9.5 |  |
-| 🟢 15 | **OKTA** | Okta, Inc. | 9.41 |  |
-|  | **ZS** | Zscaler Inc. | 9.2 |  |
-| 🟢 16 | **CRL** | Charles River Laboratories | 8.93 |  |
-| 🌊 2 | **BBY** | Best Buy | 8.41 |  |
-| 🟡 1 | **TGT** | Target Corporation | 8.25 |  |
-| 🌊 3 | **HUM** | Humana | 8.13 |  |
-| 🌊 1 | **VTRS** | Viatris | 8.04 |  |
-|  | **CRWD** | CrowdStrike | 7.98 |  |
+| 🟢 18 | **CRL** | Charles River Laboratories | 10.36 |  |
+| 🟢 73 | **MRNA** | Moderna | 9.67 |  |
+| 🌊 2 | **ZS** | Zscaler Inc. | 9.58 |  |
+| 🟢 17 | **OKTA** | Okta, Inc. | 9.34 |  |
+| 🟢 8 | **PANW** | Palo Alto Networks | 9.05 |  |
+| 🟢 5 | **HUM** | Humana | 8.74 |  |
+| 🌊 2 | **CRWD** | CrowdStrike | 7.7 |  |
+|  | **RVTY** | Revvity | 7.2 |  |
+|  | **VTRS** | Viatris | 7.12 |  |
+| 🔴 2 | **TGT** | Target Corporation | 5.84 |  |
 
 Legend: 🌊 momentum building · 🟢 market leader · 🟡 leadership weakening · 🔴 leadership broken.
 Day count is cumulative over the run (wave + green). Score = leadership strength 1-10 (+1 elite bonus).

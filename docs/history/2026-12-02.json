@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-02",
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 18,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 10.36,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 73,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.67,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 9.58,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 17,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 9.34,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 8,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 9.05,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 5,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 8.74,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 7.7,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "RVTY",
+   "name": "Revvity",
+   "score": 7.2,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "VTRS",
+   "name": "Viatris",
+   "score": 7.12,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udd34",
+   "days": 2,
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "score": 5.84,
+   "commodity_flag": ""
+  }
+ ]
+}
