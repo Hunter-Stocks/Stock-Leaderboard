@@ -1,85 +1,101 @@
 {
- "date": "2026-12-02",
- "generated_utc": "2026-12-02T17:00:35.067438+00:00",
+ "date": "2026-12-03",
+ "generated_utc": "2026-12-03T21:10:12.468879+00:00",
  "board": [
   {
    "status": "\ud83d\udfe2",
    "days": 18,
-   "symbol": "CRL",
-   "name": "Charles River Laboratories",
-   "score": 10.36,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe2",
-   "days": 73,
-   "symbol": "MRNA",
-   "name": "Moderna",
-   "score": 9.67,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83c\udf0a",
-   "days": 2,
-   "symbol": "ZS",
-   "name": "Zscaler Inc.",
-   "score": 9.58,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe2",
-   "days": 17,
    "symbol": "OKTA",
    "name": "Okta, Inc.",
-   "score": 9.34,
+   "score": 10.77,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udfe2",
-   "days": 8,
+   "days": 9,
    "symbol": "PANW",
    "name": "Palo Alto Networks",
-   "score": 9.05,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe2",
-   "days": 5,
-   "symbol": "HUM",
-   "name": "Humana",
-   "score": 8.74,
+   "score": 10.54,
    "commodity_flag": ""
   },
   {
    "status": "\ud83c\udf0a",
-   "days": 2,
+   "days": 3,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 10.32,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 3,
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "score": 7.7,
+   "score": 9.97,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 19,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 9.68,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 74,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.54,
    "commodity_flag": ""
   },
   {
    "status": "",
    "days": "",
-   "symbol": "RVTY",
-   "name": "Revvity",
-   "score": 7.2,
+   "symbol": "NET",
+   "name": "Cloudflare Inc.",
+   "score": 9.47,
    "commodity_flag": ""
   },
   {
    "status": "",
    "days": "",
-   "symbol": "VTRS",
-   "name": "Viatris",
-   "score": 7.12,
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "score": 9.07,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 6,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 7.61,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "score": 7.19,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "GTLB",
+   "name": "GitLab Inc.",
+   "score": 7.0,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udd34",
-   "days": 2,
+   "days": 3,
    "symbol": "TGT",
    "name": "Target Corporation",
-   "score": 5.84,
+   "score": 6.28,
    "commodity_flag": ""
   }
  ]

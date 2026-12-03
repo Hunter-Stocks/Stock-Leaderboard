@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-03",
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 18,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 10.77,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 9,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 10.54,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 3,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 10.32,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 3,
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 9.97,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 19,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 9.68,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 74,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.54,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "NET",
+   "name": "Cloudflare Inc.",
+   "score": 9.47,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "score": 9.07,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 6,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 7.61,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "score": 7.19,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "GTLB",
+   "name": "GitLab Inc.",
+   "score": 7.0,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udd34",
+   "days": 3,
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "score": 6.28,
+   "commodity_flag": ""
+  }
+ ]
+}
