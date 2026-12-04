@@ -22,7 +22,7 @@
    "days": 3,
    "symbol": "ZS",
    "name": "Zscaler Inc.",
-   "score": 10.32,
+   "score": 10.31,
    "commodity_flag": ""
   },
   {
@@ -38,7 +38,7 @@
    "days": 19,
    "symbol": "CRL",
    "name": "Charles River Laboratories",
-   "score": 9.68,
+   "score": 9.67,
    "commodity_flag": ""
   },
   {
@@ -54,7 +54,7 @@
    "days": "",
    "symbol": "NET",
    "name": "Cloudflare Inc.",
-   "score": 9.47,
+   "score": 9.46,
    "commodity_flag": ""
   },
   {
@@ -82,19 +82,11 @@
    "commodity_flag": ""
   },
   {
-   "status": "\ud83c\udf0a",
-   "days": 1,
-   "symbol": "GTLB",
-   "name": "GitLab Inc.",
-   "score": 7.0,
-   "commodity_flag": ""
-  },
-  {
    "status": "\ud83d\udd34",
    "days": 3,
    "symbol": "TGT",
    "name": "Target Corporation",
-   "score": 6.28,
+   "score": 6.27,
    "commodity_flag": ""
   }
  ]
