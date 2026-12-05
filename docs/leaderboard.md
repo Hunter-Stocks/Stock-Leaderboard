@@ -1,20 +1,22 @@
-# Market Leadership Board — 2026-12-03
+# Market Leadership Board — 2026-12-04
 
-_4 green leader(s) · 11 names on the board · updates weekdays after close_
+_6 green leader(s) · 13 names on the board · updates weekdays after close_
 
 | Status | Symbol | Name | Score | Note |
 |---|---|---|---|---|
-| 🟢 18 | **OKTA** | Okta, Inc. | 10.77 |  |
-| 🟢 9 | **PANW** | Palo Alto Networks | 10.54 |  |
-| 🌊 3 | **ZS** | Zscaler Inc. | 10.31 |  |
-| 🌊 3 | **CRWD** | CrowdStrike | 9.97 |  |
-| 🟢 19 | **CRL** | Charles River Laboratories | 9.67 |  |
-| 🟢 74 | **MRNA** | Moderna | 9.54 |  |
-|  | **NET** | Cloudflare Inc. | 9.46 |  |
-|  | **BIIB** | Biogen | 9.07 |  |
-| 🌊 6 | **HUM** | Humana | 7.61 |  |
-|  | **AMD** | Advanced Micro Devices | 7.19 |  |
-| 🔴 3 | **TGT** | Target Corporation | 6.27 |  |
+| 🟢 19 | **OKTA** | Okta, Inc. | 10.68 |  |
+| 🟢 10 | **PANW** | Palo Alto Networks | 10.54 |  |
+| 🟢 4 | **ZS** | Zscaler Inc. | 10.22 |  |
+| 🟢 4 | **CRWD** | CrowdStrike | 9.9 |  |
+| 🟢 20 | **CRL** | Charles River Laboratories | 9.72 |  |
+| 🟢 75 | **MRNA** | Moderna | 9.69 |  |
+| 🌊 1 | **NET** | Cloudflare Inc. | 9.67 |  |
+| 🌊 1 | **BIIB** | Biogen | 9.17 |  |
+|  | **FTNT** | Fortinet | 8.09 |  |
+| 🌊 7 | **HUM** | Humana | 7.76 |  |
+|  | **RVTY** | Revvity | 7.65 |  |
+| 🌊 2 | **GTLB** | GitLab Inc. | 7.46 |  |
+| 🔴 4 | **TGT** | Target Corporation | 6.03 |  |
 
 Legend: 🌊 momentum building · 🟢 market leader · 🟡 leadership weakening · 🔴 leadership broken.
 Day count is cumulative over the run (wave + green). Score = leadership strength 1-10 (+1 elite bonus).
