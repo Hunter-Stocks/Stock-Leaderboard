@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-07",
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 76,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 10.79,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 25,
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "score": 10.77,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 11,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 10.42,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "score": 8.89,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 21,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 8.82,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 5,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 8.64,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe1",
+   "days": 1,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 8.48,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "GTLB",
+   "name": "GitLab Inc.",
+   "score": 8.14,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe1",
+   "days": 1,
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 8.12,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "NET",
+   "name": "Cloudflare Inc.",
+   "score": 8.03,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "VTRS",
+   "name": "Viatris",
+   "score": 7.85,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "score": 7.76,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 8,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 7.52,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "score": 7.33,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "RVTY",
+   "name": "Revvity",
+   "score": 7.0,
+   "commodity_flag": ""
+  }
+ ]
+}
