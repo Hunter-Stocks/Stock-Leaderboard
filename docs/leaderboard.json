@@ -1,101 +1,101 @@
 {
- "date": "2026-12-10",
- "generated_utc": "2026-12-11T11:08:39.968339+00:00",
+ "date": "2026-12-11",
+ "generated_utc": "2026-12-12T11:29:36.183894+00:00",
  "board": [
   {
    "status": "\ud83d\udfe2",
-   "days": 5,
+   "days": 6,
    "symbol": "BIIB",
    "name": "Biogen",
-   "score": 9.57,
+   "score": 9.79,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udfe2",
-   "days": 28,
-   "symbol": "SN",
-   "name": "SharkNinja",
-   "score": 9.42,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe2",
-   "days": 79,
+   "days": 80,
    "symbol": "MRNA",
    "name": "Moderna",
-   "score": 9.4,
+   "score": 9.33,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udfe2",
-   "days": 14,
+   "days": 29,
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "score": 9.31,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 15,
    "symbol": "PANW",
    "name": "Palo Alto Networks",
-   "score": 9.19,
+   "score": 9.2,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 4,
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "score": 8.29,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udfe1",
-   "days": 1,
+   "days": 2,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 8.16,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe1",
+   "days": 5,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 8.1,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe1",
+   "days": 2,
    "symbol": "ZS",
    "name": "Zscaler Inc.",
-   "score": 8.45,
+   "score": 7.86,
    "commodity_flag": ""
   },
   {
    "status": "\ud83c\udf0a",
    "days": 3,
-   "symbol": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "score": 8.21,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe1",
-   "days": 1,
-   "symbol": "OKTA",
-   "name": "Okta, Inc.",
-   "score": 8.18,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83c\udf0a",
-   "days": 11,
-   "symbol": "HUM",
-   "name": "Humana",
-   "score": 8.12,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83d\udfe1",
-   "days": 4,
-   "symbol": "CRL",
-   "name": "Charles River Laboratories",
-   "score": 7.92,
-   "commodity_flag": ""
-  },
-  {
-   "status": "\ud83c\udf0a",
-   "days": 2,
    "symbol": "FTNT",
    "name": "Fortinet",
-   "score": 7.5,
+   "score": 7.83,
    "commodity_flag": ""
   },
   {
-   "status": "",
-   "days": "",
+   "status": "\ud83c\udf0a",
+   "days": 1,
    "symbol": "PTC",
    "name": "PTC Inc.",
-   "score": 7.48,
+   "score": 7.55,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 12,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 7.18,
    "commodity_flag": ""
   },
   {
    "status": "\ud83d\udd34",
-   "days": 1,
+   "days": 2,
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "score": 7.24,
+   "score": 6.54,
    "commodity_flag": ""
   }
  ]
