@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-28",
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 25,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 10.76,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 35,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 10.51,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 8,
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "score": 10.1,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 9,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 9.68,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 90,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.32,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 35,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 9.1,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 39,
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "score": 9.02,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 3,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 8.7,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 6,
+   "symbol": "NET",
+   "name": "Cloudflare Inc.",
+   "score": 8.65,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "score": 8.16,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 6,
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 8.15,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 7,
+   "symbol": "P",
+   "name": "Everpure",
+   "score": 8.11,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "score": 8.1,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 1,
+   "symbol": "GEN",
+   "name": "Gen Digital",
+   "score": 7.89,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 5,
+   "symbol": "GTLB",
+   "name": "GitLab Inc.",
+   "score": 7.7,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "RBLX",
+   "name": "Roblox Corp.",
+   "score": 7.11,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udd34",
+   "days": 1,
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "score": 6.67,
+   "commodity_flag": ""
+  }
+ ]
+}
