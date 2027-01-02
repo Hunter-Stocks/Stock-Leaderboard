@@ -1,4 +1,125 @@
 {
  "date": "2026-12-31",
- "board": []
+ "board": [
+  {
+   "status": "\ud83d\udfe2",
+   "days": 38,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "score": 10.66,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 28,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "score": 10.46,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 11,
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "score": 10.29,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 12,
+   "symbol": "ZS",
+   "name": "Zscaler Inc.",
+   "score": 9.84,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 93,
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "score": 9.72,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 9,
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "score": 9.52,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 9,
+   "symbol": "NET",
+   "name": "Cloudflare Inc.",
+   "score": 9.21,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 38,
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "score": 8.88,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 42,
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "score": 8.65,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83d\udfe2",
+   "days": 6,
+   "symbol": "HUM",
+   "name": "Humana",
+   "score": 8.52,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 4,
+   "symbol": "GEN",
+   "name": "Gen Digital",
+   "score": 8.49,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 2,
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "score": 8.24,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 10,
+   "symbol": "P",
+   "name": "Everpure",
+   "score": 7.87,
+   "commodity_flag": ""
+  },
+  {
+   "status": "\ud83c\udf0a",
+   "days": 8,
+   "symbol": "GTLB",
+   "name": "GitLab Inc.",
+   "score": 7.63,
+   "commodity_flag": ""
+  },
+  {
+   "status": "",
+   "days": "",
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "score": 7.6,
+   "commodity_flag": ""
+  }
+ ]
 }
